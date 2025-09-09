@@ -1,0 +1,15 @@
+# .streamlit/config.toml
+[theme]
+# The primary color for interactive elements
+primaryColor="#ee160aa9"
+
+# The main background color
+backgroundColor="#0606ddff"
+
+# The background for containers like the sidebar
+secondaryBackgroundColor="#848484ff"
+
+# The color for all text
+textColor="#c1c1c1ff"
+
+font="sans serif"
